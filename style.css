@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-decoration: none;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+}
+
+.head-log {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px;
+}
+
+.head-log h1{
+    color: #6d00fb;
+}
+
+.head-log ul {
+    display: flex;
+    gap: 20px;
+}
+
+.head-log li a{
+    color: #1e00ff77;
+}
+
+.home-page{
+    height: 90vh;
+    background-image: linear-gradient(to bottom right, rgb(58, 94, 240), rgb(233, 53, 170));
+}  
+
+.home-page{
+      
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    gap: 25px;
+}
+
+
+ 
+.home-page h1{
+    font-size: 4em;
+    width: 40%;
+    text-align: center;
+    
+}
+
+.home-page p{
+    font-size: 1.3em;
+    width: 40%;
+    text-align: center;
+}
+
+.home-page button{
+    padding: 20px 40px;
+    border: solid 1px #fff;
+    outline: none;
+    border-radius: 50px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1.1em;
+    background:#ffffff50;
+}
+
+.home-page button:hover{
+    background: linear-gradient(to bottom right, rgb(58, 94, 240), rgb(233, 53, 170));
+    color: #fffefe;
+    border: none;
+}
+
+.about-us article{
+    padding: 30px
+}
+
+.about-us h1 {
+    padding: 50px;
+    font-size: 2em;
+    text-align: center;
+    padding: 50px;
+}
+
+.about-us article{
+    display: flex;
+    gap: 50px;
+}
+
+.about-us figure{
+    
+    width: 60%;
+    height: 70vh;
+    border-radius: 30px;
+    overflow: hidden;
+    outline: #00000050;
+}
+
+.about-us .about-details{
+    width: 50%;
+    font-size: 3vh;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.about-details .btn-click button{
+     padding: 15px 10px;
+     width: 30%;
+    border: solid 1px #a3a2a2;
+    outline: none;
+    border-radius: 50px;
+    color: #6d00fb;
+    font-weight: 600;
+    margin-bottom: 5px;
+    background:#ffffff50;  
+}
+ 
+ .btn-click button:hover{
+     padding: 15px 10px;
+     width: 30%;
+    border: solid 1px #a3a2a2;
+    outline: none;
+    border-radius: 50px;
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 5px;
+    background:#002aff;
+}
+
+
+.featured-work h1{
+    padding: 50px;
+    font-size: 2em;
+    text-align: center;
+}
+
+.featured-work .grid-card{
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 50px;
+    padding: 50px;
+    margin-left: 10%;
+   
+    
+    
+    
+}
+  
+.featured-work .grid-card figure{
+    height: 70vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 10px #9e9d9d;
+    
+}
+
+.grid-card figure .img-container{
+    height: 45%;
+}
+
+.grid-card figure figcaption{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+}
+
+.grid-card figcaption p {
+    color: #abaaaad6;
+}
+
+.grid-card figcaption button {
+    padding:5px;
+    outline: none;
+    border: none;
+    border-radius: 20px;
+    color: #0c0c0c;
+    font-weight: 400;  
+}
+
+figcaption div {
+    width: 100%;
+/*    border: solid black;*/
+    display: flex;
+    gap: 10px;
+}
+
+.featured-work .grid-card :hover{
+    box-shadow: 0 0 10px #000000;
+}
+
+.featured-work .grid-card figure :hover {
+    box-shadow: none;
+}
